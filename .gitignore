@@ -1,0 +1,75 @@
+# Node.js
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+package-lock.json
+pnpm-lock.yaml
+yarn.lock
+
+# Build / dist
+/dist/
+/build/
+/.next/
+/.nuxt/
+/.cache/
+coverage/
+.tmp/
+.temp/
+
+# Environment
+.env
+.env.*
+!.env.example
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# Logs
+logs/
+*.log
+*.log.*
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+ENV/
+.env.py
+
+# Python build
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# Jupyter & data
+.ipynb_checkpoints/
+*.sqlite3
+*.db
+/data/
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDEs / editors
+.vscode/
+.idea/
+*.swp
+*.swo
+*.swn
+*.swm
+
+# Misc
+*.bak
+*.tmp
+*.temp
+
+# Fog node specific
+fog_node/__pycache__/
+fog_node/.ipynb_checkpoints/

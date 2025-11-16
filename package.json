@@ -1,0 +1,14 @@
+{
+  "name": "vitalisync-care-root",
+  "private": true,
+  "version": "0.0.0",
+  "scripts": {
+    "dev:backend": "npm --prefix ./backend run dev",
+    "dev:frontend": "npm --prefix ./frontend run dev",
+    "dev": "concurrently -n backend,frontend -c green,blue \"npm --prefix ./backend run dev\" \"npm --prefix ./frontend run dev\"",
+    "start": "concurrently -n backend,frontend -c green,blue \"npm --prefix ./backend run start\" \"npm --prefix ./frontend run preview\""
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  }
+}
